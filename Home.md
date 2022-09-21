@@ -4,7 +4,9 @@ Welcome to the CS360_team_group wiki!
 1. google account
 2. app script
 3. node.js
-4.
+4. CSS
+5. HTML
+6. googlsheet
 
 
 **ขั้นตอนการติดตั้งเเละการสร้างระบบมีดังนี้**
