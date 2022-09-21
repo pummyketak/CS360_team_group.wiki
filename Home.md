@@ -60,5 +60,28 @@ Welcome to the CS360_team_group wiki!
 
 
 ## 2. Webchat
+Environment ที่จำเป็น
+node.js
+git
+
+Setup
+npm install #ลงnode module ที่จำเป็น
+npm start #เปิด server
+
+UI ของ Web Chat
+![Screenshot (284)](https://user-images.githubusercontent.com/112501960/191563088-35b87cac-7835-4845-9d19-4bdc68b65a5e.png)
 
 ## 3. Chatbot system
+
+Environment ที่จำเป็น
+node.js
+git
+
+Setup
+npm install #ลงnode module ที่จำเป็น
+npm start #เปิด server
+
+UI ของ Web Chatbot
+![Screenshot (283)](https://user-images.githubusercontent.com/112501960/191562792-933d7671-a7c1-44fd-91e7-36ffc0aace66.png)
+
+
