@@ -35,7 +35,25 @@ Welcome to the CS360_team_group wiki!
 ![appscript_url_to_sheet](https://user-images.githubusercontent.com/89339473/191482062-62a5768a-4750-4966-8da4-457b88f07dad.png)
 
 
+6. สร้างไฟล์ index.html เพื่อเป็นUIของระบบ login
+รายละเอียดไฟล์ index.html : 
 
+โดยกำหนดบรรทัด window.open ให้เป็นลิงค์urlไปยัง webchat ดังรูป
+
+///
+
+
+
+7. การ deploy ตัวlogin ให้กดที่ "การทำให้ใช้งานได้" ปุ่มสีฟ้าด้านบนขวา 
+
+จากนั้นเลือกประเภทระบบเป็น"webapp" เเล้วตั้งค่าผู้มีสิทธ์เข้าถึงเป็น"ทุกคน" เเล้วกด ทำให้ใช้งานได้
+
+จะได้ url ที่พร้อมใช้งานระบบ login
+
+![deploy_login](https://user-images.githubusercontent.com/89339473/191503102-228b2eee-4677-46a0-9ccc-ae6e9baa248e.png)
+
+
+![url_login](https://user-images.githubusercontent.com/89339473/191503817-fad10816-e0a4-4a55-82ae-3a2ef66c29ed.png)
 
 
 
