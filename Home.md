@@ -7,7 +7,7 @@ Welcome to the CS360_team_group wiki!
 4.
 
 
-**ขั้นตอนการติดตั้งเเละการสร้างระบบของโครงงานมีดังนี้**
+**ขั้นตอนการติดตั้งเเละการสร้างระบบมีดังนี้**
 ## 1. Login system
 1. เข้าสู่ระบบ google account ด้วย gmail
 2. เข้าสู google sheet เพื่อสร้าง sheet ในการเก็บ Username / Password
