@@ -1,5 +1,3 @@
-# Update Sprint 2
-
 ## Task ที่ทำใน Sprint 2
 -----------------
 
